@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WIN MOVING</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f5f7fa;color:#333}
+
+/* HEADER */
+header{
+    background:#0d2d50;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+}
+header img{height:45px}
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    height:550px;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1601582585123-0c8b7f7c9d4b');
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+.hero h1{font-size:40px}
+
+/* BUTTON */
+.btn{
+    margin-top:15px;
+    padding:12px 25px;
+    background:#1f4e79;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{padding:60px 40px}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover{transform:translateY(-5px)}
+
+/* GALLERY */
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* FORM */
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+form input, form textarea{
+    margin:10px 0;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* FLOAT BUTTON */
+.float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.float a{
+    padding:12px;
+    border-radius:50%;
+    color:white;
+    text-align:center;
+    font-size:18px;
+}
+.call{background:#e53935}
+.zalo{background:#008fe5}
+
+/* FOOTER */
+footer{
+    background:#081a30;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <!-- ?? LOGO b?n thay link ?nh c?a b?n vào ?ây -->
+    <img src="logo.png" alt="WIN Moving">
+    <nav>
+        <a href="#">Trang ch?</a>
+        <a href="#">D?ch v?</a>
+        <a href="#">??t xe</a>
+        <a href="#">Liên h?</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div data-aos="fade-up">
+        <h1>Nhanh Chóng – Tin C?y – Chuyên Nghi?p</h1>
+        <button class="btn">G?i ngay: 0906 758 526</button>
+    </div>
+</section>
+
+<section>
+    <h2 data-aos="fade-up">D?ch v?</h2>
+    <div class="services">
+        <div class="card" data-aos="zoom-in">
+            <h3>Chuy?n nhà</h3>
+            <p>?óng gói – v?n chuy?n – l?p ??t</p>
+        </div>
+        <div class="card" data-aos="zoom-in">
+            <h3>Chuy?n v?n phòng</h3>
+            <p>Nhanh chóng, không gián ?o?n</p>
+        </div>
+        <div class="card" data-aos="zoom-in">
+            <h3>Chuy?n kho x??ng</h3>
+            <p>An toàn thi?t b?, máy móc</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 data-aos="fade-up">Hình ?nh th?c t?</h2>
+    <div class="services gallery">
+        <!-- ?? thay b?ng ?nh b?n g?i -->
+        <img src="xe1.jpg">
+        <img src="xe2.jpg">
+        <img src="catalogue.jpg">
+    </div>
+</section>
+
+<section>
+    <h2 data-aos="fade-up">??t xe online</h2>
+    <form data-aos="fade-up">
+        <input type="text" placeholder="H? tên">
+        <input type="tel" placeholder="S? ?i?n tho?i">
+        <input type="text" placeholder="??a ?i?m chuy?n">
+        <textarea placeholder="Ghi chú"></textarea>
+        <button class="btn">G?i yêu c?u</button>
+    </form>
+</section>
+
+<footer>
+    © WIN MOVING - Hotline: 0906 758 526
+</footer>
+
+<!-- FLOAT BUTTON -->
+<div class="float">
+    <a href="tel:0906758526" class="call">??</a>
+    <a href="https://zalo.me/0906758526" class="zalo">Z</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html> 
